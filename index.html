@@ -1689,7 +1689,7 @@ footer h4{font-family:var(--display);font-weight:600;font-size:20px;margin:0 0 1
 <script>
 const PROJECTS = [
  {id:"synapsys", num:"01", name:"SynapSys", sub:"Designing Calm Within Daily Flow", p:"#2E6F9E", pd:"#7DB3DA",
-  cat:"Product Design · App", year:"2025–26", ctx:"Final year project · Temasek Polytechnic", tags:["product","uiux","game"], tagLabels:["Product Design","Play Design","Research"],
+  cat:"Product Design · App", year:"2025–26", ctx:"Final year project · Temasek Polytechnic", award:"International Design Award, Silver", tags:["product","uiux","game"], tagLabels:["Product Design","Play Design","Research"],
   hero:"syn-cover.jpg", thumb:"syn-cover.jpg", thumbPos:"0% 50%",
   blurb:"A play system that turns restless energy into focus and coordination for children with ADHD."},
  {id:"lumi", role:"Solo · design, art &amp; code", num:"02", name:"Lumi", sub:"A Calm Companion App", p:"#2F7E79", pd:"#7CC9C2",
@@ -2038,6 +2038,7 @@ function viewHome(){
   <section class="wrap honours" id="recSec">
     <div class="sec-head"><h2>Recognition</h2><a class="btn" href="#journey">My Journey <span class="arr">${arrow}</span></a></div>
     <div class="hlist">
+      <div class="hrow rv"><span class="yr">2026</span><h3>International Design Award, Silver</h3><p>Silver at the International Design Awards (IDA) for SynapSys, my final year project.</p></div>
       <div class="hrow rv"><span class="yr">Oct 2026</span><h3>Lim Doa Hin Scholarship</h3><p>S$10,000 award for deserving SIT undergraduates, AY26/27.</p></div>
       <div class="hrow rv"><span class="yr">Oct 2025</span><h3>Director's List</h3><p>School of Design's roll of honour for the top 10% of academic achievers, AY2024/25.</p></div>
       <div class="hrow rv"><span class="yr">Oct 2025</span><h3>Heart of Gold Award</h3><p>PED Awards 2025, for empathy-driven leadership and peer support.</p></div>
@@ -2086,7 +2087,7 @@ function initHome(){
 function projectShell(p, inner){
   const i = PROJECTS.indexOf(p);
   const nexts = [PROJECTS[(i+1)%PROJECTS.length], PROJECTS[(i+2)%PROJECTS.length]];
-  const meta = [["Category",p.cat], p.year?["Year",p.year]:null, ["Context",p.ctx], p.role && !(p.tags||[]).includes("passion")?["My role",p.role]:null].filter(Boolean);
+  const meta = [["Category",p.cat], p.year?["Year",p.year]:null, ["Context",p.ctx], p.award?["Award",p.award]:null, p.role && !(p.tags||[]).includes("passion")?["My role",p.role]:null].filter(Boolean);
   return `<article class="proj" style="--p:${p.p};--p-d:${p.pd}">
     <header class="wrap p-head">
       <h1>${p.name} <em>–</em> ${p.sub}</h1>
@@ -5238,7 +5239,7 @@ const TL = [
  {k:"volunteer", when:"Jan 2024", h:"Student Volunteer", org:"APSN",
   li:["Prepared materials and guided participants with special needs through a card-making activity"]},
  {k:"edu", when:"Apr 2023 – Apr 2026", h:"Diploma in Product Experience & Design", org:"Temasek Polytechnic",
-  link:"synapsys", li:["Director's List (top 10%) and Heart of Gold Award, 2025","Final year project: SynapSys, a modular play system for children with ADHD","PED+ sub-committee, PEDay group leader, certified Peer Support Leader","NLB Heart and Soul Showcase: reimagining Changi Airport Terminal 5 with AI tools"]},
+  link:"synapsys", li:["Director's List (top 10%) and Heart of Gold Award, 2025","Final year project: SynapSys, a modular play system for children with ADHD, which won Silver at the International Design Awards 2026","PED+ sub-committee, PEDay group leader, certified Peer Support Leader","NLB Heart and Soul Showcase: reimagining Changi Airport Terminal 5 with AI tools"]},
  {k:"service", when:"Apr 2023 – Now", h:"Food Service Worker", org:"Potato Corner · Part-time",
   li:["Food prep, cashiering, opening and closing duties at a fast-paced outlet"]},
  {k:"service", when:"Oct 2022 – Jun 2023", h:"Food Service Worker", org:"Shake Shack · Part-time",
@@ -5280,6 +5281,7 @@ function viewJourney(){
   <section class="wrap block">
     <div class="sec-head"><h2>Honours &amp; Awards</h2></div>
     <div class="honour-grid">
+      <div class="hcard rv"><small>2026 · International Design Awards</small><h3>IDA Silver for SynapSys</h3><p>Silver at the International Design Awards, which recognise design talent worldwide, for my final year project.</p></div>
       <div class="hcard rv"><small>Oct 2026 · SIT</small><h3>Lim Doa Hin Scholarship</h3><p>A S$10,000 scholarship for deserving full-time SIT undergraduates, AY26/27.</p></div>
       <div class="hcard rv"><small>Oct 2025 · TP School of Design</small><h3>Director's List AY2024/25</h3><p>The school's roll of honour for the top 10% of academic achievers.</p></div>
       <div class="hcard rv"><small>Oct 2025 · PED Awards</small><h3>Heart of Gold</h3><p>For empathy-driven leadership, peer support and human-centred collaboration.</p></div>
